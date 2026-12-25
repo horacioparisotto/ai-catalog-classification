@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/horacioparisotto/ai-catalog-classification/actions/workflows/ci.yml/badge.svg)](https://github.com/horacioparisotto/ai-catalog-classification/actions/workflows/ci.yml)
 
+![ai-catalog-classification: embeddings propose, an LLM chooses twice. 6,102 products reclassified at Tur.com.](docs/banner.png)
+
 Patterns behind the AI catalog reclassification I led at **[Tur.com](https://www.tur.com/)**, a global travel marketplace: **6,102 products** moved from 227 categories that had no rules into **14 categories and 90 subcategories** in three languages, with Customer Support and SEO in the loop. Embeddings propose candidates, a language model (GPT-4.1 mini in production) chooses among them, and people review the cases the model wasn't sure about.
 
 > **Note.** Every sample here was written from scratch, independently, for this portfolio. None of it is employer code, and it contains no employer prompts, taxonomy, products, data or infrastructure details. The taxonomy and products in `testdata/` are invented. The models sit behind small interfaces with deterministic fakes, so everything compiles and runs with no credentials; an optional OpenAI adapter is included.
@@ -14,6 +16,10 @@ go test ./...
 go run ./cmd/demo            # fakes, no credentials
 OPENAI_API_KEY=... go run ./cmd/demo   # optional, costs a few cents
 ```
+
+![Output of go run ./cmd/demo: 28 products classified into safe, medium and doubtful zones, a review queue for the doubtful ones, and the blind evaluation.](docs/demo.png)
+
+![go test -cover: all tests pass, 88.1% coverage.](docs/tests.png)
 
 ## Patterns
 
