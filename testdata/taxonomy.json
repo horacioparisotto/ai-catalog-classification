@@ -1,0 +1,14 @@
+[
+  {"id": "outdoor.hiking", "category": "Outdoor", "name": "Hiking and trekking", "description": "Guided walks, trails, mountain hikes and multi-day treks on foot."},
+  {"id": "outdoor.cycling", "category": "Outdoor", "name": "Cycling and bike rides", "description": "Bike rentals, cycling routes and guided bike rides, including e-bikes."},
+  {"id": "outdoor.snow", "category": "Outdoor", "name": "Snow and ski", "description": "Ski lessons, snowboarding, snowshoe walks and ski passes."},
+  {"id": "water.boat", "category": "Water", "name": "Boat trips and cruises", "description": "Boat rides, sailing trips, catamaran cruises and river cruises."},
+  {"id": "water.diving", "category": "Water", "name": "Diving and snorkeling", "description": "Scuba diving courses, snorkeling trips and underwater excursions."},
+  {"id": "water.kayak", "category": "Water", "name": "Kayak and paddle", "description": "Kayaking, canoeing, rafting and stand-up paddle on rivers, lakes and sea."},
+  {"id": "food.tasting", "category": "Food and drink", "name": "Wine and food tasting", "description": "Wine tastings, vineyard visits, cheese and food tasting sessions."},
+  {"id": "food.cooking", "category": "Food and drink", "name": "Cooking classes", "description": "Hands-on cooking classes where you prepare and eat local dishes."},
+  {"id": "food.walks", "category": "Food and drink", "name": "Food walks and markets", "description": "Walking food tours through markets, street food stalls and local eateries."},
+  {"id": "culture.museums", "category": "Culture", "name": "Museums and galleries", "description": "Museum tickets, art galleries and guided visits to exhibitions."},
+  {"id": "culture.history", "category": "Culture", "name": "Historic sites and city walks", "description": "Guided city walks, historic old towns, ruins, castles and monuments."},
+  {"id": "culture.shows", "category": "Culture", "name": "Shows and live music", "description": "Tango shows, concerts, theatre and live music performances at night."}
+]
