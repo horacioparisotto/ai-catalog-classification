@@ -11,7 +11,7 @@ import (
 	"os"
 	"sort"
 
-	classify "github.com/horacioparisotto/catalog-classification-go"
+	classify "github.com/horacioparisotto/ai-catalog-classification"
 )
 
 func load(path string, v any) {

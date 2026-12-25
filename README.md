@@ -1,6 +1,6 @@
-# catalog-classification-go
+# ai-catalog-classification
 
-[![CI](https://github.com/horacioparisotto/catalog-classification-go/actions/workflows/ci.yml/badge.svg)](https://github.com/horacioparisotto/catalog-classification-go/actions/workflows/ci.yml)
+[![CI](https://github.com/horacioparisotto/ai-catalog-classification/actions/workflows/ci.yml/badge.svg)](https://github.com/horacioparisotto/ai-catalog-classification/actions/workflows/ci.yml)
 
 Patterns behind the AI catalog reclassification I led at **[Tur.com](https://www.tur.com/)**, a global travel marketplace: **6,102 products** moved from 227 categories that had no rules into **14 categories and 90 subcategories** in three languages, with Customer Support and SEO in the loop. Embeddings propose candidates, a language model (GPT-4.1 mini in production) chooses among them, and people review the cases the model wasn't sure about.
 
