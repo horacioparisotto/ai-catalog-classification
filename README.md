@@ -9,7 +9,7 @@ Patterns behind the AI catalog reclassification I led at **[Tur.com](https://www
 > **Note.** Every sample here was written from scratch, independently, for this portfolio. None of it is employer code, and it contains no employer prompts, taxonomy, products, data or infrastructure details. The taxonomy and products in `testdata/` are invented. The models sit behind small interfaces with deterministic fakes, so everything compiles and runs with no credentials; an optional OpenAI adapter is included.
 
 **Status in production:** shipped, with a search category filter, SEO category pages and a backoffice module, behind feature flags that are not yet enabled. Customer Support reviewed the 99 products where the model disagreed with itself.
-Full case study: [horacioparisotto.com](https://www.horacioparisotto.com/)
+Full case study: [horacioparisotto.com](https://horacioparisotto.com/)
 
 ```bash
 go test ./...
@@ -72,4 +72,4 @@ cmd/demo/        runs the whole flow on testdata/
 
 ---
 
-Horacio Parisotto · Senior / Lead Full-Stack, Search & AI Engineer · [Portfolio](https://www.horacioparisotto.com/) · [LinkedIn](https://www.linkedin.com/in/horacioparisotto/)
+Horacio Parisotto · Senior / Lead Full-Stack, Search & AI Engineer · [Portfolio](https://horacioparisotto.com/) · [LinkedIn](https://www.linkedin.com/in/horacioparisotto/)
